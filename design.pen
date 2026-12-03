@@ -1,0 +1,3522 @@
+{
+  "version": "2.26",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "SmSv7",
+          "x": 0,
+          "y": 0,
+          "name": "1 · Home · Landing · Default",
+          "clip": true,
+          "width": 1280,
+          "fill": "$surface",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "USrtH",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 72,
+              "fill": "$surface",
+              "padding": [
+                0,
+                64
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Vy9nu",
+                  "name": "Logo",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "p717X",
+                      "name": "Logo Text",
+                      "fill": "$primary",
+                      "content": "Clínica Wiza",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-title-sm",
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "H3vly",
+                  "name": "Nav",
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "z9Rm6I",
+                      "name": "Início",
+                      "fill": "$text",
+                      "content": "Início",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-body",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kD2gF",
+                      "name": "Serviços",
+                      "fill": "$text",
+                      "content": "Serviços",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-body",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "B7haQs",
+                      "name": "Médicos",
+                      "fill": "$text",
+                      "content": "Médicos",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-body",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DFlAK",
+                      "name": "Contato",
+                      "fill": "$text",
+                      "content": "Contato",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-body",
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PBvN5",
+                  "name": "CTA",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 270,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#f2f9ee",
+                        "position": 0
+                      },
+                      {
+                        "color": "#e6f2de",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qhYrc",
+                      "name": "Button Primary",
+                      "width": 150,
+                      "height": 44,
+                      "fill": "$primary",
+                      "cornerRadius": "$radius-full",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NwNyd",
+                          "name": "Label",
+                          "fill": "$text",
+                          "content": "Agendar consulta",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xXPoN",
+              "name": "Hero",
+              "width": "fill_container",
+              "height": 560,
+              "fill": "$surface",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "$shadow",
+                "offset": {
+                  "x": 0,
+                  "y": 4
+                },
+                "blur": 16
+              },
+              "gap": 48,
+              "padding": 64,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "G7yCv",
+                  "layoutPosition": "absolute",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Hero Background",
+                  "width": 1280,
+                  "height": 560,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 270,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#f2f9ee",
+                        "position": 0
+                      },
+                      {
+                        "color": "#e6f2de",
+                        "position": 1
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "m0kM0H",
+                  "name": "Hero Left",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fgKT1",
+                      "name": "Eyebrow",
+                      "fill": "$primary",
+                      "content": "Clínica Wiza · Cuidado humano",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-small",
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "c5qz5s",
+                      "name": "Headline",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Cuidando da sua saúde com acolhimento e confiança",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-display",
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LwIGi",
+                      "name": "Subhead",
+                      "fill": "$text-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Atendimento médico de qualidade, com profissionais qualificados e agendamento simples em poucos passos.",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-body",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YHzx5",
+                      "name": "Hero Buttons",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QNhv0",
+                          "name": "Primary Button",
+                          "width": 180,
+                          "height": 48,
+                          "fill": "$primary",
+                          "cornerRadius": "$radius-full",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "M4FdHY",
+                              "name": "Label",
+                              "fill": "$on-dark",
+                              "content": "Agendar consulta",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body",
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bCPmy",
+                          "name": "Secondary Button",
+                          "width": 160,
+                          "height": 48,
+                          "fill": "$surface",
+                          "cornerRadius": "$radius-full",
+                          "stroke": "$primary",
+                          "strokeWidth": 2,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Gb2hI",
+                              "name": "Label",
+                              "fill": "$primary",
+                              "content": "Fale conosco",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body",
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "X4glC",
+                  "name": "Hero Image",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "dentistozkanguner",
+                    "link": "https://unsplash.com/@dentistozkanguner",
+                    "author": "Ozkan Guner"
+                  },
+                  "width": 560,
+                  "height": 400,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1663182120513-9effe46f79f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzkzODZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "cover"
+                  },
+                  "cornerRadius": "$radius-xl"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "blfBb",
+              "name": "Services",
+              "width": "fill_container",
+              "fill": "$surface",
+              "layout": "vertical",
+              "gap": 32,
+              "padding": 64,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "scjrc",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Nossos serviços",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "XWa68",
+                  "name": "Subtitle",
+                  "fill": "$text-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "Uma gama de cuidados para atender você e a sua família.",
+                  "textAlign": "center",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-body",
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "Eyqj1",
+                  "name": "Services Grid",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GXaCt",
+                      "name": "Row 1",
+                      "width": "fill_container",
+                      "gap": 24,
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wsRne",
+                          "name": "Card/Service",
+                          "width": 360,
+                          "fill": "$surface",
+                          "cornerRadius": "$radius-lg",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "hnN6c",
+                              "name": "Image",
+                              "metadata": {
+                                "type": "unsplash",
+                                "username": "m_dominguez_marketing",
+                                "link": "https://unsplash.com/@m_dominguez_marketing",
+                                "author": "Martha Dominguez de Gouveia"
+                              },
+                              "width": "fill_container",
+                              "height": 180,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "mode": "cover"
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FubAv",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 20,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "NSJGp",
+                                  "name": "Title",
+                                  "fill": "$text",
+                                  "content": "Clínica geral",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-title-sm",
+                                  "fontWeight": "bold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "T9FLw",
+                                  "name": "Desc",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Atendimento médico geral para diagnóstico e tratamento.",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body-sm",
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "y0sPOX",
+                                  "name": "Meta",
+                                  "width": "fill_container",
+                                  "gap": 12,
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "RpJmw",
+                                      "name": "Price",
+                                      "fill": "$primary",
+                                      "content": "30.000 kz",
+                                      "fontFamily": "$font-family",
+                                      "fontSize": "$text-body",
+                                      "fontWeight": "bold"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "X5EuY2",
+                                      "name": "Button",
+                                      "width": 100,
+                                      "height": 36,
+                                      "fill": "$primary",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "qpxO4",
+                                          "name": "Label",
+                                          "fill": "$on-dark",
+                                          "content": "Agendar",
+                                          "fontFamily": "$font-family",
+                                          "fontSize": "$text-body-sm",
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wFsiA",
+                          "name": "Card/Service",
+                          "width": 360,
+                          "fill": "$surface",
+                          "cornerRadius": "$radius-lg",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "nZiVK",
+                              "name": "Image",
+                              "metadata": {
+                                "type": "unsplash",
+                                "username": "naosouogagliasso",
+                                "link": "https://unsplash.com/@naosouogagliasso",
+                                "author": "Bruno Rodrigues"
+                              },
+                              "width": "fill_container",
+                              "height": 180,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "mode": "cover"
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "P4WuQ",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 20,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "yZU5n",
+                                  "name": "Title",
+                                  "fill": "$text",
+                                  "content": "Cardiologia",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-title-sm",
+                                  "fontWeight": "bold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "D5i6LP",
+                                  "name": "Desc",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Cuidados do coração e sistema cardiovascular.",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body-sm",
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "gwRT4",
+                                  "name": "Meta",
+                                  "width": "fill_container",
+                                  "gap": 12,
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "FBlLz",
+                                      "name": "Price",
+                                      "fill": "$primary",
+                                      "content": "70.000 kz",
+                                      "fontFamily": "$font-family",
+                                      "fontSize": "$text-body",
+                                      "fontWeight": "bold"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "TgBJU",
+                                      "name": "Button",
+                                      "width": 100,
+                                      "height": 36,
+                                      "fill": "$primary",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "AJH0q",
+                                          "name": "Label",
+                                          "fill": "$on-dark",
+                                          "content": "Agendar",
+                                          "fontFamily": "$font-family",
+                                          "fontSize": "$text-body-sm",
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "C5pTl",
+                          "name": "Card/Service",
+                          "width": 360,
+                          "fill": "$surface",
+                          "cornerRadius": "$radius-lg",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "C5I0Na",
+                              "name": "Image",
+                              "width": "fill_container",
+                              "height": 180,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "mode": "cover"
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "fUiqn",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 20,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "D2ITg",
+                                  "name": "Title",
+                                  "fill": "$text",
+                                  "content": "Pediatria",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-title-sm",
+                                  "fontWeight": "bold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "fVpkE",
+                                  "name": "Desc",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Cuidados especializados para crianças e adolescentes.",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body-sm",
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "aS2SF",
+                                  "name": "Meta",
+                                  "width": "fill_container",
+                                  "gap": 12,
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "eY8DL",
+                                      "name": "Price",
+                                      "fill": "$primary",
+                                      "content": "12.000 kz",
+                                      "fontFamily": "$font-family",
+                                      "fontSize": "$text-body",
+                                      "fontWeight": "bold"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "MjdUg",
+                                      "name": "Button",
+                                      "width": 100,
+                                      "height": 36,
+                                      "fill": "$primary",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "SsqxR",
+                                          "name": "Label",
+                                          "fill": "$on-dark",
+                                          "content": "Agendar",
+                                          "fontFamily": "$font-family",
+                                          "fontSize": "$text-body-sm",
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Tb27Q",
+                      "name": "Row 2",
+                      "width": "fill_container",
+                      "gap": 24,
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ApohR",
+                          "name": "Card/Service",
+                          "width": 360,
+                          "fill": "$surface",
+                          "cornerRadius": "$radius-lg",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "p4RRej",
+                              "name": "Image",
+                              "metadata": {
+                                "type": "unsplash",
+                                "username": "xbmpro",
+                                "link": "https://unsplash.com/@xbmpro",
+                                "author": "César Badilla Miranda"
+                              },
+                              "width": "fill_container",
+                              "height": 180,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1688565632604-d5d1e9c4f282?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzg4MjR8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "cover"
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "y2ydh",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 20,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "UrJgd",
+                                  "name": "Title",
+                                  "fill": "$text",
+                                  "content": "Ortopedia",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-title-sm",
+                                  "fontWeight": "bold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "bWBsZ",
+                                  "name": "Desc",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Tratamento do sistema musculoesquelético.",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body-sm",
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "GQp4a",
+                                  "name": "Meta",
+                                  "width": "fill_container",
+                                  "gap": 12,
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "JJFLS",
+                                      "name": "Price",
+                                      "fill": "$primary",
+                                      "content": "220.000 kz",
+                                      "fontFamily": "$font-family",
+                                      "fontSize": "$text-body",
+                                      "fontWeight": "bold"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "FJpKt",
+                                      "name": "Button",
+                                      "width": 100,
+                                      "height": 36,
+                                      "fill": "$primary",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "A8UVdg",
+                                          "name": "Label",
+                                          "fill": "$on-dark",
+                                          "content": "Agendar",
+                                          "fontFamily": "$font-family",
+                                          "fontSize": "$text-body-sm",
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nZUSh",
+                          "name": "Card/Service",
+                          "width": 360,
+                          "fill": "$surface",
+                          "cornerRadius": "$radius-lg",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "RPAZZ",
+                              "name": "Image",
+                              "metadata": {
+                                "type": "unsplash",
+                                "username": "alexandermassph",
+                                "link": "https://unsplash.com/@alexandermassph",
+                                "author": "Alexander Mass"
+                              },
+                              "width": "fill_container",
+                              "height": 180,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1733685373532-e67c3f68786a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzg4MjR8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "cover"
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ji2aD",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 20,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "d5VIx",
+                                  "name": "Title",
+                                  "fill": "$text",
+                                  "content": "Dermatologia",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-title-sm",
+                                  "fontWeight": "bold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "DYbYg",
+                                  "name": "Desc",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Cuidados com a pele, cabelos e unhas.",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body-sm",
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "B5bCYn",
+                                  "name": "Meta",
+                                  "width": "fill_container",
+                                  "gap": 12,
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "gsNSg",
+                                      "name": "Price",
+                                      "fill": "$primary",
+                                      "content": "200.000 kz",
+                                      "fontFamily": "$font-family",
+                                      "fontSize": "$text-body",
+                                      "fontWeight": "bold"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "Vrvjt",
+                                      "name": "Button",
+                                      "width": 100,
+                                      "height": 36,
+                                      "fill": "$primary",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "LRuPV",
+                                          "name": "Label",
+                                          "fill": "$on-dark",
+                                          "content": "Agendar",
+                                          "fontFamily": "$font-family",
+                                          "fontSize": "$text-body-sm",
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bhY9F",
+                          "name": "Card/Service",
+                          "width": 360,
+                          "fill": "$surface",
+                          "cornerRadius": "$radius-lg",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "RXfxC",
+                              "name": "Image",
+                              "width": "fill_container",
+                              "height": 180,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "mode": "cover"
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "UvAuX",
+                              "name": "Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 20,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "tSmGt",
+                                  "name": "Title",
+                                  "fill": "$text",
+                                  "content": "Ginecologia",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-title-sm",
+                                  "fontWeight": "bold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "TjtlU",
+                                  "name": "Desc",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Saúde da mulher e sistema reprodutivo.",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body-sm",
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "zcxAB",
+                                  "name": "Meta",
+                                  "width": "fill_container",
+                                  "gap": 12,
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "P33zXH",
+                                      "name": "Price",
+                                      "fill": "$primary",
+                                      "content": "190.000 kz",
+                                      "fontFamily": "$font-family",
+                                      "fontSize": "$text-body",
+                                      "fontWeight": "bold"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "sNXO6",
+                                      "name": "Button",
+                                      "width": 100,
+                                      "height": 36,
+                                      "fill": "$primary",
+                                      "cornerRadius": "$radius-full",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "CsuMT",
+                                          "name": "Label",
+                                          "fill": "$on-dark",
+                                          "content": "Agendar",
+                                          "fontFamily": "$font-family",
+                                          "fontSize": "$text-body-sm",
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oQJRT",
+              "name": "Doctors",
+              "width": "fill_container",
+              "fill": "$fill-1",
+              "layout": "vertical",
+              "gap": 32,
+              "padding": 64,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LirxT",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Nossos médicos",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "T1T4c",
+                  "name": "Subtitle",
+                  "fill": "$text-muted",
+                  "content": "Equipe qualificada e dedicada ao seu bem-estar.",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-body",
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "qqXu9",
+                  "name": "Doctors Row",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p3oMI",
+                      "name": "Card/Doctor",
+                      "clip": true,
+                      "width": 260,
+                      "fill": "$surface",
+                      "cornerRadius": "$radius-lg",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "n5NZW",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "usmanyousaf",
+                            "link": "https://unsplash.com/@usmanyousaf",
+                            "author": "Usman Yousaf"
+                          },
+                          "width": "fill_container",
+                          "height": 240,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1612523138351-4643808db8f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzg4Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "cover"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zGJ0F",
+                          "name": "Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 20,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "opysE",
+                              "name": "Name",
+                              "fill": "$text",
+                              "content": "Dr. Carlos Andrade",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-title-sm",
+                              "fontWeight": "bold"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "NyFs7",
+                              "name": "Badge",
+                              "fill": "$tint-selected",
+                              "cornerRadius": "$radius-full",
+                              "padding": [
+                                4,
+                                12
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LtHup",
+                                  "name": "Spec",
+                                  "fill": "$primary",
+                                  "content": "Cardiologista",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "dYcKW",
+                              "name": "Bio",
+                              "fill": "$text-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Especialista em cardiologia com mais de 15 anos de experiência.",
+                              "textAlign": "center",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wL4xu",
+                      "name": "Card/Doctor",
+                      "clip": true,
+                      "width": 260,
+                      "fill": "$surface",
+                      "cornerRadius": "$radius-lg",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "IRUvq",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "imik",
+                            "link": "https://unsplash.com/@imik",
+                            "author": "Michael Guertin"
+                          },
+                          "width": "fill_container",
+                          "height": 240,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1738159724340-76d1ea6077e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzg4Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "cover"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pu620",
+                          "name": "Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 20,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "a0OBTc",
+                              "name": "Name",
+                              "fill": "$text",
+                              "content": "Dra. Ana Paula Silva",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-title-sm",
+                              "fontWeight": "bold"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "VL1nZ",
+                              "name": "Badge",
+                              "fill": "$tint-selected",
+                              "cornerRadius": "$radius-full",
+                              "padding": [
+                                4,
+                                12
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "H1BBxB",
+                                  "name": "Spec",
+                                  "fill": "$primary",
+                                  "content": "Pediatra",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ONVD2",
+                              "name": "Bio",
+                              "fill": "$text-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Especialista em pediatria com foco em cuidados infantis.",
+                              "textAlign": "center",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mVLuB",
+                      "name": "Card/Doctor",
+                      "clip": true,
+                      "width": 260,
+                      "fill": "$surface",
+                      "cornerRadius": "$radius-lg",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "S0O9M",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "cinematic_life_nic",
+                            "link": "https://unsplash.com/@cinematic_life_nic",
+                            "author": "Rainer Eli"
+                          },
+                          "width": "fill_container",
+                          "height": 240,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1740770075961-77f4be12436e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzg4Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "cover"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "F6O5H3",
+                          "name": "Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 20,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "XHsin",
+                              "name": "Name",
+                              "fill": "$text",
+                              "content": "Dr. Marcos Oliveira",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-title-sm",
+                              "fontWeight": "bold"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Slkq9",
+                              "name": "Badge",
+                              "fill": "$tint-selected",
+                              "cornerRadius": "$radius-full",
+                              "padding": [
+                                4,
+                                12
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hH1hl",
+                                  "name": "Spec",
+                                  "fill": "$primary",
+                                  "content": "Ortopedista",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "DZ1id",
+                              "name": "Bio",
+                              "fill": "$text-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Especialista em ortopedia e cirurgia do trauma.",
+                              "textAlign": "center",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "m65sfp",
+                      "name": "Card/Doctor",
+                      "clip": true,
+                      "width": 260,
+                      "fill": "$surface",
+                      "cornerRadius": "$radius-lg",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ok0La",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "siednji",
+                            "link": "https://unsplash.com/@siednji",
+                            "author": "Siednji Leon"
+                          },
+                          "width": "fill_container",
+                          "height": 240,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1623854766464-c3645e6841d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzg4Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "cover"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B6Y6ZG",
+                          "name": "Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 20,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "BTJeD",
+                              "name": "Name",
+                              "fill": "$text",
+                              "content": "Dra. Juliana Santos",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-title-sm",
+                              "fontWeight": "bold"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "SCVua",
+                              "name": "Badge",
+                              "fill": "$tint-selected",
+                              "cornerRadius": "$radius-full",
+                              "padding": [
+                                4,
+                                12
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "AEZG7",
+                                  "name": "Spec",
+                                  "fill": "$primary",
+                                  "content": "Dermatologista",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "BhRXM",
+                              "name": "Bio",
+                              "fill": "$text-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Especialista em dermatologia clínica e estética.",
+                              "textAlign": "center",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UZ5dq",
+              "name": "Testimonials",
+              "width": "fill_container",
+              "fill": "$surface",
+              "layout": "vertical",
+              "gap": 32,
+              "padding": 64,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "wPp6Q",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Depoimentos",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "dCOOL",
+                  "name": "Subtitle",
+                  "fill": "$text-muted",
+                  "content": "O que nossos pacientes dizem.",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-body",
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "gBcbm",
+                  "name": "Testimonials Row",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Z76oqb",
+                      "name": "Card/Testimonial",
+                      "width": 360,
+                      "fill": "$surface",
+                      "cornerRadius": "$radius-lg",
+                      "stroke": "$border",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PtdPS",
+                          "name": "Quote",
+                          "fill": "$text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "“Excelente atendimento! O Dr. Carlos foi muito atencioso e resolveu meu problema rapidamente.”",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cfNFD",
+                          "name": "Author",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "CAVEm",
+                              "name": "Avatar",
+                              "metadata": {
+                                "type": "unsplash",
+                                "username": "rastin2001",
+                                "link": "https://unsplash.com/@rastin2001",
+                                "author": "Rustin mokhtari"
+                              },
+                              "width": 48,
+                              "height": 48,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1721956514577-f6c15d73e585?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzg4NTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "cover"
+                              },
+                              "cornerRadius": "$radius-full"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "iO01I",
+                              "name": "Info",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "JctXa",
+                                  "name": "Name",
+                                  "fill": "$text",
+                                  "content": "Delini",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body-sm",
+                                  "fontWeight": "bold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "FMrfo",
+                                  "name": "Title",
+                                  "fill": "$text-muted",
+                                  "content": "Paciente",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z8TcTU",
+                      "name": "Card/Testimonial",
+                      "width": 360,
+                      "fill": "$surface",
+                      "cornerRadius": "$radius-lg",
+                      "stroke": "$border",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RzFHG",
+                          "name": "Quote",
+                          "fill": "$text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "“A Dra. Ana é maravilhosa com as crianças. Meu filho adora as consultas.”",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "d1BA4b",
+                          "name": "Author",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "QyQGK",
+                              "name": "Avatar",
+                              "metadata": {
+                                "type": "unsplash",
+                                "username": "h_popowski",
+                                "link": "https://unsplash.com/@h_popowski",
+                                "author": "Hannah Popowski"
+                              },
+                              "width": 48,
+                              "height": 48,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1738511980236-c670a95a3970?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzg4NTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "cover"
+                              },
+                              "cornerRadius": "$radius-full"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "OqPJp",
+                              "name": "Info",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Ya4Lo",
+                                  "name": "Name",
+                                  "fill": "$text",
+                                  "content": "Eanes",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body-sm",
+                                  "fontWeight": "bold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "F0tM96",
+                                  "name": "Title",
+                                  "fill": "$text-muted",
+                                  "content": "Pai de paciente",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wcoNx",
+                      "name": "Card/Testimonial",
+                      "width": 360,
+                      "fill": "$surface",
+                      "cornerRadius": "$radius-lg",
+                      "stroke": "$border",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fCKQT",
+                          "name": "Quote",
+                          "fill": "$text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "“Estrutura moderna, profissionais qualificados e atendimento humanizado.”",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TomhU",
+                          "name": "Author",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "YRSlt",
+                              "name": "Avatar",
+                              "metadata": {
+                                "type": "unsplash",
+                                "username": "godz1",
+                                "link": "https://unsplash.com/@godz1",
+                                "author": "Godz1"
+                              },
+                              "width": 48,
+                              "height": 48,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1701463387028-3947648f1337?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzg4NTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "cover"
+                              },
+                              "cornerRadius": "$radius-full"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Kfdd5",
+                              "name": "Info",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "G0OEhv",
+                                  "name": "Name",
+                                  "fill": "$text",
+                                  "content": "Baptista",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body-sm",
+                                  "fontWeight": "bold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "LKNpj",
+                                  "name": "Title",
+                                  "fill": "$text-muted",
+                                  "content": "Paciente",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AlQ0S",
+              "name": "CTA Section",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 270,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#f2f9ee",
+                    "position": 0
+                  },
+                  {
+                    "color": "#e6f2de",
+                    "position": 1
+                  }
+                ]
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 64,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "W3Ns9",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Agende sua consulta",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "AhpqC",
+                  "name": "Subtitle",
+                  "fill": "$text-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "Escolha o serviço e o horário que melhor se encaixam na sua rotina.",
+                  "textAlign": "center",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-body",
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "n24Fe",
+                  "name": "CTA Button",
+                  "width": 200,
+                  "height": 48,
+                  "fill": "$primary",
+                  "cornerRadius": "$radius-full",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Jl9C6",
+                      "name": "Label",
+                      "fill": "$on-dark",
+                      "content": "Agendar agora",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-body",
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "V35Hu",
+              "name": "Footer",
+              "width": "fill_container",
+              "fill": "$text",
+              "layout": "vertical",
+              "gap": 32,
+              "padding": [
+                48,
+                64
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Q4VUkg",
+                  "name": "Footer Top",
+                  "width": "fill_container",
+                  "gap": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cEtam",
+                      "name": "Col About",
+                      "width": 320,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QxXlI",
+                          "name": "Logo",
+                          "fill": "$on-dark",
+                          "content": "Clínica Wiza",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-title-sm",
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dTEBV",
+                          "name": "About",
+                          "fill": "$on-dark-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Cuidado médico com acolhimento, profissionalismo e simplicidade.",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body-sm",
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xV3VC",
+                      "name": "Col Links",
+                      "width": 200,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PcrFE",
+                          "name": "Heading",
+                          "fill": "$on-dark",
+                          "content": "Links",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lz8Ve",
+                          "name": "Início",
+                          "fill": "$on-dark-muted",
+                          "content": "Início",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body-sm",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lJAyc",
+                          "name": "Serviços",
+                          "fill": "$on-dark-muted",
+                          "content": "Serviços",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body-sm",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TJAQg",
+                          "name": "Médicos",
+                          "fill": "$on-dark-muted",
+                          "content": "Médicos",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body-sm",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "klKjD",
+                          "name": "Contato",
+                          "fill": "$on-dark-muted",
+                          "content": "Contato",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body-sm",
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xHqMU",
+                      "name": "Col Contact",
+                      "width": 260,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xZoYp",
+                          "name": "Heading",
+                          "fill": "$on-dark",
+                          "content": "Contato",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Au4bg",
+                          "name": "Phone",
+                          "fill": "$on-dark-muted",
+                          "content": "+244 900 000 000",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body-sm",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wyyII",
+                          "name": "Email",
+                          "fill": "$on-dark-muted",
+                          "content": "contato@clinicawiza.com",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body-sm",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OHLYC",
+                          "name": "Address",
+                          "fill": "$on-dark-muted",
+                          "content": "Luanda, Angola",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body-sm",
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "q35KJo",
+                  "name": "Footer Bottom",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TWElg",
+                      "name": "Copyright",
+                      "fill": "$on-dark-muted",
+                      "content": "© 2026 Clínica Wiza. Todos os direitos reservados.",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-small",
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UwIIj",
+          "x": 0,
+          "y": 3325,
+          "name": "1 · Home · Landing · Mobile",
+          "clip": true,
+          "width": 390,
+          "fill": "$surface",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "xKjZd",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 64,
+              "fill": "$surface",
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ZddxU",
+                  "name": "Logo",
+                  "fill": "$primary",
+                  "content": "Clínica Wiza",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title-sm",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "icon",
+                  "id": "vxZNt",
+                  "name": "Menu",
+                  "width": 24,
+                  "height": 24,
+                  "icon": "menu",
+                  "library": "lucide",
+                  "fill": "$text"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NOSnU",
+              "name": "Hero",
+              "width": "fill_container",
+              "fill": "$surface",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "$shadow",
+                "offset": {
+                  "x": 0,
+                  "y": 4
+                },
+                "blur": 16
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                24,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Q3RvIG",
+                  "layoutPosition": "absolute",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Hero Background",
+                  "width": 390,
+                  "height": 520,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 270,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#f2f9ee",
+                        "position": 0
+                      },
+                      {
+                        "color": "#e6f2de",
+                        "position": 1
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "RdXPT",
+                  "name": "Eyebrow",
+                  "fill": "$primary",
+                  "content": "Clínica Wiza · Cuidado humano",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-small",
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "GVu1c",
+                  "name": "Headline",
+                  "fill": "$text",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Cuidando da sua saúde com acolhimento",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "DD25U",
+                  "name": "Subhead",
+                  "fill": "$text-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Atendimento médico de qualidade com agendamento simples.",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-body-sm",
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "bEifA",
+                  "name": "Hero Image",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "silverkblack",
+                    "link": "https://unsplash.com/@silverkblack",
+                    "author": "Vitaly Gariev"
+                  },
+                  "width": "fill_container",
+                  "height": 200,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1758691462482-2b6ccbaefa6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzkzODZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "cover"
+                  },
+                  "cornerRadius": "$radius-lg"
+                },
+                {
+                  "type": "frame",
+                  "id": "CBLQq",
+                  "name": "Buttons",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ri9R4",
+                      "name": "Primary Button",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "$primary",
+                      "cornerRadius": "$radius-full",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "S07krf",
+                          "name": "Label",
+                          "fill": "$on-dark",
+                          "content": "Agendar consulta",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UpQdW",
+                      "name": "Secondary Button",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "$surface",
+                      "cornerRadius": "$radius-full",
+                      "stroke": "$primary",
+                      "strokeWidth": 2,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "p6VMD",
+                          "name": "Label",
+                          "fill": "$primary",
+                          "content": "Fale conosco",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "t7elnt",
+              "name": "Services",
+              "width": "fill_container",
+              "fill": "$surface",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                24,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rXEPR",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Nossos serviços",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "frame",
+                  "id": "oFKsY",
+                  "name": "Card",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-lg",
+                  "stroke": "$border",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WaeAM",
+                      "name": "Image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "divaris",
+                        "link": "https://unsplash.com/@divaris",
+                        "author": "Divaris Shirichena"
+                      },
+                      "width": "fill_container",
+                      "height": 140,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "mode": "cover"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RXxgI",
+                      "name": "Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W2pFn",
+                          "name": "Title",
+                          "fill": "$text",
+                          "content": "Clínica geral",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-title-sm",
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hraeX",
+                          "name": "Meta",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MmdZE",
+                              "name": "Price",
+                              "fill": "$primary",
+                              "content": "30.000 kz",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "bold"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "vX14e",
+                              "name": "Button",
+                              "width": 90,
+                              "height": 32,
+                              "fill": "$primary",
+                              "cornerRadius": "$radius-full",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "s22mOl",
+                                  "name": "Label",
+                                  "fill": "$on-dark",
+                                  "content": "Agendar",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oskYy",
+                  "name": "Card",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-lg",
+                  "stroke": "$border",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HZKQK",
+                      "name": "Image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "maluqueirooz",
+                        "link": "https://unsplash.com/@maluqueirooz",
+                        "author": "Maria Luísa Queiroz"
+                      },
+                      "width": "fill_container",
+                      "height": 140,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "mode": "cover"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "c4Y49",
+                      "name": "Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "upZA3",
+                          "name": "Title",
+                          "fill": "$text",
+                          "content": "Cardiologia",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-title-sm",
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KVLEv",
+                          "name": "Meta",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "U9D8C",
+                              "name": "Price",
+                              "fill": "$primary",
+                              "content": "70.000 kz",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "bold"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qLuD4",
+                              "name": "Button",
+                              "width": 90,
+                              "height": 32,
+                              "fill": "$primary",
+                              "cornerRadius": "$radius-full",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "rMdeu",
+                                  "name": "Label",
+                                  "fill": "$on-dark",
+                                  "content": "Agendar",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FUvH9",
+                  "name": "Card",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-lg",
+                  "stroke": "$border",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cMTOf",
+                      "name": "Image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "leonardodbi",
+                        "link": "https://unsplash.com/@leonardodbi",
+                        "author": "Leonardo Iribe"
+                      },
+                      "width": "fill_container",
+                      "height": 140,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1756152374103-81bb0189aa23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzkwNTd8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "cover"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zw4ap",
+                      "name": "Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jrjVk",
+                          "name": "Title",
+                          "fill": "$text",
+                          "content": "Pediatria",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-title-sm",
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "h0dxaV",
+                          "name": "Meta",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NgcA1",
+                              "name": "Price",
+                              "fill": "$primary",
+                              "content": "12.000 kz",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "bold"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "no3lU",
+                              "name": "Button",
+                              "width": 90,
+                              "height": 32,
+                              "fill": "$primary",
+                              "cornerRadius": "$radius-full",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "s9CKkD",
+                                  "name": "Label",
+                                  "fill": "$on-dark",
+                                  "content": "Agendar",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-small",
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rF1do",
+              "name": "Doctors",
+              "width": "fill_container",
+              "fill": "$fill-1",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                24,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "vVBYx",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Nossos médicos",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "frame",
+                  "id": "s1GzW",
+                  "name": "Card",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-lg",
+                  "gap": 12,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oI7Yr",
+                      "name": "Image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "soybrenofotografia",
+                        "link": "https://unsplash.com/@soybrenofotografia",
+                        "author": "SoyBreno"
+                      },
+                      "width": 80,
+                      "height": 80,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1756699272376-4eb3a6369576?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzkwNTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": "$radius-md"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "G016jn",
+                      "name": "Info",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ckd6Z",
+                          "name": "Name",
+                          "fill": "$text",
+                          "content": "Dr. Carlos Andrade",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bmtO0",
+                          "name": "Spec",
+                          "fill": "$primary",
+                          "content": "Cardiologista",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-small",
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Y08aMO",
+                  "name": "Card",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-lg",
+                  "gap": 12,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "R2RRBu",
+                      "name": "Image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "juancarballo",
+                        "link": "https://unsplash.com/@juancarballo",
+                        "author": "Juan Carballo Diaz"
+                      },
+                      "width": 80,
+                      "height": 80,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1548666986-87721ac443fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzkwNTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": "$radius-md"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ST8Vz",
+                      "name": "Info",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VHQN5",
+                          "name": "Name",
+                          "fill": "$text",
+                          "content": "Dra. Ana Paula Silva",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-body",
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FTogS",
+                          "name": "Spec",
+                          "fill": "$primary",
+                          "content": "Pediatra",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-small",
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zdtPN",
+              "name": "Testimonials",
+              "width": "fill_container",
+              "fill": "$surface",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                24,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Zqy6w",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Depoimentos",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "frame",
+                  "id": "IhNOb",
+                  "name": "Card",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-lg",
+                  "stroke": "$border",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "n8FeS",
+                      "name": "Quote",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "“Excelente atendimento! O Dr. Carlos foi muito atencioso.”",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-body-sm",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gGiUl",
+                      "name": "Author",
+                      "fill": "$text-muted",
+                      "content": "Delini",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-small",
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xNn6D",
+                  "name": "Card",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-lg",
+                  "stroke": "$border",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hQyFm",
+                      "name": "Quote",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "“A Dra. Ana é maravilhosa com as crianças.”",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-body-sm",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "E5xQ8v",
+                      "name": "Author",
+                      "fill": "$text-muted",
+                      "content": "Eanes",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-small",
+                      "fontWeight": "bold"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fJTjQ",
+              "name": "CTA",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 270,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#f2f9ee",
+                    "position": 0
+                  },
+                  {
+                    "color": "#e6f2de",
+                    "position": 1
+                  }
+                ]
+              },
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                24,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "EfmO4",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Agende sua consulta",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-title-sm",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "frame",
+                  "id": "A8D1MG",
+                  "name": "Button",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "$primary",
+                  "cornerRadius": "$radius-full",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VNcqo",
+                      "name": "Label",
+                      "fill": "$on-dark",
+                      "content": "Agendar agora",
+                      "fontFamily": "$font-family",
+                      "fontSize": "$text-body",
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PihaA",
+              "name": "Footer",
+              "width": "fill_container",
+              "fill": "$text",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                24,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "q83rY",
+                  "name": "Logo",
+                  "fill": "$on-dark",
+                  "content": "Clínica Wiza",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-body",
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "Y85Qdt",
+                  "name": "Copyright",
+                  "fill": "$on-dark-muted",
+                  "content": "© 2026 Clínica Wiza",
+                  "fontFamily": "$font-family",
+                  "fontSize": "$text-small",
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "aDY1N",
+          "x": 1360,
+          "y": 0,
+          "name": "1 · Home · Landing · Booking Modal",
+          "clip": true,
+          "width": 1280,
+          "height": 800,
+          "fill": "$overlay",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "js557",
+              "name": "Overlay",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$overlay",
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "p6Mfs",
+                  "name": "Modal",
+                  "clip": true,
+                  "width": 480,
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-xl",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nWPAB",
+                      "name": "Header",
+                      "width": "fill_container",
+                      "height": 64,
+                      "fill": "$surface",
+                      "stroke": "$divider",
+                      "strokeWidth": 1,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QXjuI",
+                          "name": "Title",
+                          "fill": "$text",
+                          "content": "Agendar consulta",
+                          "fontFamily": "$font-family",
+                          "fontSize": "$text-title-sm",
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "pH3mq",
+                          "name": "Close",
+                          "width": 20,
+                          "height": 20,
+                          "icon": "x",
+                          "library": "lucide",
+                          "fill": "$text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cXADa",
+                      "name": "Body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "on2g9",
+                          "name": "Field",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "S0wAj",
+                              "name": "Label",
+                              "fill": "$text",
+                              "content": "Nome completo",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "PwHPc",
+                              "name": "Input",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$surface",
+                              "cornerRadius": "$radius-md",
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Ytkce",
+                                  "name": "Placeholder",
+                                  "fill": "$text-placeholder",
+                                  "content": "Digite nome completo...",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dWi3F",
+                          "name": "Field",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "IhxOP",
+                              "name": "Label",
+                              "fill": "$text",
+                              "content": "Telefone",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "IqKAN",
+                              "name": "Input",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$surface",
+                              "cornerRadius": "$radius-md",
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ivTc5",
+                                  "name": "Placeholder",
+                                  "fill": "$text-placeholder",
+                                  "content": "Digite telefone...",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vaPPY",
+                          "name": "Field",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "OkGk1",
+                              "name": "Label",
+                              "fill": "$text",
+                              "content": "Serviço",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pOutJ",
+                              "name": "Input",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$surface",
+                              "cornerRadius": "$radius-md",
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "PUXzi",
+                                  "name": "Placeholder",
+                                  "fill": "$text-placeholder",
+                                  "content": "Digite serviço...",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "z7DDz",
+                          "name": "Field",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "A1zj4j",
+                              "name": "Label",
+                              "fill": "$text",
+                              "content": "Data",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "BysgK",
+                              "name": "Input",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$surface",
+                              "cornerRadius": "$radius-md",
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "PL600",
+                                  "name": "Placeholder",
+                                  "fill": "$text-placeholder",
+                                  "content": "Digite data...",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k4SVhx",
+                          "name": "Field",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dRgFs",
+                              "name": "Label",
+                              "fill": "$text",
+                              "content": "Horário",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body-sm",
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "kY1iZ",
+                              "name": "Input",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$surface",
+                              "cornerRadius": "$radius-md",
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "KOoK3",
+                                  "name": "Placeholder",
+                                  "fill": "$text-placeholder",
+                                  "content": "Digite horário...",
+                                  "fontFamily": "$font-family",
+                                  "fontSize": "$text-body",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uMarY",
+                      "name": "Footer",
+                      "width": "fill_container",
+                      "fill": "$surface",
+                      "gap": 12,
+                      "padding": 24,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QzeRQ",
+                          "name": "Cancel",
+                          "width": 100,
+                          "height": 44,
+                          "fill": "$surface",
+                          "cornerRadius": "$radius-full",
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "n2g3n",
+                              "name": "Label",
+                              "fill": "$text",
+                              "content": "Cancelar",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "h9LdQj",
+                          "name": "Submit",
+                          "width": 140,
+                          "height": 44,
+                          "fill": "$primary",
+                          "cornerRadius": "$radius-full",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "BOhqo",
+                              "name": "Label",
+                              "fill": "$on-dark",
+                              "content": "Confirmar",
+                              "fontFamily": "$font-family",
+                              "fontSize": "$text-body",
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "text": {
+      "type": "color",
+      "value": "#1F2937"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#6B7280"
+    },
+    "text-placeholder": {
+      "type": "color",
+      "value": "#9CA3AF"
+    },
+    "text-disabled": {
+      "type": "color",
+      "value": "#D1D5DB"
+    },
+    "on-dark": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "on-dark-muted": {
+      "type": "color",
+      "value": "#E5E7EB"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "fill-1": {
+      "type": "color",
+      "value": "#e6e6e6"
+    },
+    "fill-2": {
+      "type": "color",
+      "value": "#93c87c"
+    },
+    "border": {
+      "type": "color",
+      "value": "#E5E7EB"
+    },
+    "border-hover": {
+      "type": "color",
+      "value": "#D1D5DB"
+    },
+    "divider": {
+      "type": "color",
+      "value": "#F3F4F6"
+    },
+    "tint-hover": {
+      "type": "color",
+      "value": "#5d9c4214"
+    },
+    "tint-hover-soft": {
+      "type": "color",
+      "value": "#5d9c420A"
+    },
+    "tint-selected": {
+      "type": "color",
+      "value": "#5d9c421F"
+    },
+    "tint-pressed": {
+      "type": "color",
+      "value": "#5d9c4229"
+    },
+    "primary": {
+      "type": "color",
+      "value": "#5d9c42"
+    },
+    "primary-hover": {
+      "type": "color",
+      "value": "#487833"
+    },
+    "primary-pressed": {
+      "type": "color",
+      "value": "#487833"
+    },
+    "focus": {
+      "type": "color",
+      "value": "#5d9c42"
+    },
+    "overlay": {
+      "type": "color",
+      "value": "#00000080"
+    },
+    "shadow": {
+      "type": "color",
+      "value": "#00000014"
+    },
+    "shadow-strong": {
+      "type": "color",
+      "value": "#00000029"
+    },
+    "success": {
+      "type": "color",
+      "value": "#75b958"
+    },
+    "success-bg": {
+      "type": "color",
+      "value": "#e6e6e6"
+    },
+    "success-text": {
+      "type": "color",
+      "value": "#487833"
+    },
+    "success-strong": {
+      "type": "color",
+      "value": "#487833"
+    },
+    "success-action": {
+      "type": "color",
+      "value": "#5d9c42"
+    },
+    "warn": {
+      "type": "color",
+      "value": "#D97706"
+    },
+    "warn-bg": {
+      "type": "color",
+      "value": "#FEF3C7"
+    },
+    "warn-text": {
+      "type": "color",
+      "value": "#92400E"
+    },
+    "warn-strong": {
+      "type": "color",
+      "value": "#B45309"
+    },
+    "warn-action": {
+      "type": "color",
+      "value": "#D97706"
+    },
+    "danger": {
+      "type": "color",
+      "value": "#DC2626"
+    },
+    "danger-bg": {
+      "type": "color",
+      "value": "#FEE2E2"
+    },
+    "danger-text": {
+      "type": "color",
+      "value": "#991B1B"
+    },
+    "danger-strong": {
+      "type": "color",
+      "value": "#B91C1C"
+    },
+    "danger-action": {
+      "type": "color",
+      "value": "#DC2626"
+    },
+    "font-family": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "text-display": {
+      "type": "number",
+      "value": 32
+    },
+    "text-title": {
+      "type": "number",
+      "value": 24
+    },
+    "text-title-sm": {
+      "type": "number",
+      "value": 20
+    },
+    "text-body": {
+      "type": "number",
+      "value": 16
+    },
+    "text-body-sm": {
+      "type": "number",
+      "value": 14
+    },
+    "text-small": {
+      "type": "number",
+      "value": 12
+    },
+    "space-1": {
+      "type": "number",
+      "value": 4
+    },
+    "space-2": {
+      "type": "number",
+      "value": 8
+    },
+    "space-3": {
+      "type": "number",
+      "value": 12
+    },
+    "space-4": {
+      "type": "number",
+      "value": 16
+    },
+    "space-6": {
+      "type": "number",
+      "value": 24
+    },
+    "space-8": {
+      "type": "number",
+      "value": 32
+    },
+    "space-12": {
+      "type": "number",
+      "value": 48
+    },
+    "space-16": {
+      "type": "number",
+      "value": 64
+    },
+    "radius-sm": {
+      "type": "number",
+      "value": 4
+    },
+    "radius-md": {
+      "type": "number",
+      "value": 8
+    },
+    "radius-lg": {
+      "type": "number",
+      "value": 12
+    },
+    "radius-xl": {
+      "type": "number",
+      "value": 16
+    },
+    "radius-full": {
+      "type": "number",
+      "value": 9999
+    },
+    "sidebar-width": {
+      "type": "number",
+      "value": 260
+    },
+    "content-max": {
+      "type": "number",
+      "value": 1200
+    },
+    "phone-width": {
+      "type": "number",
+      "value": 390
+    }
+  },
+  "fileToken": "9f3dde52-4796-45ca-90e0-18de9f584699"
+}

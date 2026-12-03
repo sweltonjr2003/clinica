@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Wiza — Cuidado humano e confiável</title>
+  <meta name="description" content="Clínica Wiza: atendimento médico de qualidade com agendamento simples em poucos passos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" defer></script>
+  <style>
+    :root {
+      --text: #1F2937;
+      --text-muted: #6B7280;
+      --text-placeholder: #9CA3AF;
+      --surface: #FFFFFF;
+      --fill-1: #e6e6e6;
+      --fill-2: #93c87c;
+      --border: #E5E7EB;
+      --divider: #F3F4F6;
+      --tint-selected: #5d9c421F;
+      --primary: #5d9c42;
+      --primary-hover: #487833;
+      --focus: #5d9c42;
+      --overlay: rgba(0,0,0,0.5);
+      --shadow: rgba(0,0,0,0.08);
+      --shadow-strong: rgba(0,0,0,0.16);
+      --success: #75b958;
+      --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      --text-display: 32px;
+      --text-title: 24px;
+      --text-title-sm: 20px;
+      --text-body: 16px;
+      --text-body-sm: 14px;
+      --text-small: 12px;
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+      --radius-xl: 16px;
+      --radius-full: 9999px;
+      --content-max: 1200px;
+      --phone-width: 390px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-family);
+      color: var(--text);
+      background: var(--surface);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    .container { max-width: var(--content-max); margin: 0 auto; padding: 0 var(--space-6); }
+
+    /* Header */
+    .header {
+      position: sticky; top: 0; z-index: 90;
+      background: var(--surface);
+      border-bottom: 1px solid var(--divider);
+      transition: box-shadow 0.2s ease;
+    }
+    .header.scrolled { box-shadow: 0 2px 12px var(--shadow); }
+    .header-inner {
+      max-width: var(--content-max); margin: 0 auto; padding: 0 var(--space-6);
+      height: 72px; display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+    }
+    .logo { font-size: var(--text-title-sm); font-weight: 700; color: var(--primary); }
+    .nav { display: flex; align-items: center; gap: var(--space-8); }
+    .nav a { font-size: var(--text-body); color: var(--text); transition: color 0.2s; }
+    .nav a:hover { color: var(--primary); }
+    .header-actions { display: flex; align-items: center; gap: var(--space-3); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+      padding: 12px 24px; border-radius: var(--radius-full); font-size: var(--text-body); font-weight: 600;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s; min-height: 44px;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); transform: translateY(-1px); }
+    .btn-secondary { background: var(--surface); color: var(--primary); border: 2px solid var(--primary); }
+    .btn-secondary:hover { background: var(--tint-selected); }
+    .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .menu-btn { display: none; width: 44px; height: 44px; align-items: center; justify-content: center; color: var(--text); }
+    .mobile-nav { display: none; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(270deg, #f2f9ee 0%, #e6f2de 100%);
+      padding: var(--space-16) 0;
+      position: relative; overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0; opacity: 0.35; pointer-events: none;
+    }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-inner {
+      position: relative; z-index: 1; max-width: var(--content-max); margin: 0 auto; padding: 0 var(--space-6);
+      display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-12); align-items: center;
+    }
+    .hero-eyebrow { font-size: var(--text-small); font-weight: 600; color: var(--primary); margin-bottom: var(--space-3); letter-spacing: 0.04em; text-transform: uppercase; }
+    .hero h1 { font-size: var(--text-display); line-height: 1.15; margin-bottom: var(--space-4); }
+    .hero p { font-size: var(--text-body); color: var(--text-muted); margin-bottom: var(--space-6); max-width: 520px; }
+    .hero-buttons { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .hero-content-anim { animation: heroIn 0.8s ease both; }
+    @keyframes heroIn { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+    .hero-image { border-radius: var(--radius-xl); overflow: hidden; box-shadow: 0 12px 32px var(--shadow-strong); }
+    .hero-image img { width: 100%; height: 400px; object-fit: cover; }
+
+    /* Sections */
+    .section { padding: var(--space-16) 0; }
+    .section-alt { background: var(--fill-1); }
+    .section-header { text-align: center; margin-bottom: var(--space-12); }
+    .section-header h2 { font-size: var(--text-title); margin-bottom: var(--space-3); }
+    .section-header p { color: var(--text-muted); max-width: 600px; margin: 0 auto; }
+
+    /* Services */
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+    .service-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px var(--shadow); }
+    .service-img { width: 100%; height: 180px; object-fit: cover; background: var(--fill-1); }
+    .service-body { padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-3); }
+    .service-body h3 { font-size: var(--text-title-sm); }
+    .service-body p { color: var(--text-muted); font-size: var(--text-body-sm); flex: 1; }
+    .service-meta { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); margin-top: var(--space-2); }
+    .service-price { font-weight: 700; color: var(--primary); }
+
+    /* Doctors */
+    .doctors-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-6); }
+    .doctor-card {
+      background: var(--surface); border-radius: var(--radius-lg); overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .doctor-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px var(--shadow); }
+    .doctor-img { width: 100%; height: 240px; object-fit: cover; background: var(--fill-2); }
+    .doctor-body { padding: var(--space-4); text-align: center; display: flex; flex-direction: column; gap: var(--space-2); }
+    .doctor-body h3 { font-size: var(--text-title-sm); }
+    .badge {
+      display: inline-block; background: var(--tint-selected); color: var(--primary);
+      padding: 4px 12px; border-radius: var(--radius-full); font-size: var(--text-small); font-weight: 600;
+      align-self: center;
+    }
+    .doctor-bio { color: var(--text-muted); font-size: var(--text-body-sm); }
+
+    /* Testimonials */
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+    .testimonial-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .testimonial-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px var(--shadow); }
+    .testimonial-quote { font-size: var(--text-body); color: var(--text); flex: 1; }
+    .testimonial-author { display: flex; align-items: center; gap: var(--space-3); }
+    .testimonial-avatar { width: 48px; height: 48px; border-radius: var(--radius-full); object-fit: cover; background: var(--fill-2); }
+    .testimonial-name { font-size: var(--text-body-sm); font-weight: 600; }
+    .testimonial-role { font-size: var(--text-small); color: var(--text-muted); }
+
+    /* CTA */
+    .cta {
+      background: linear-gradient(270deg, #f2f9ee 0%, #e6f2de 100%);
+      padding: var(--space-16) 0; text-align: center;
+    }
+    .cta h2 { font-size: var(--text-title); margin-bottom: var(--space-3); }
+    .cta p { color: var(--text-muted); max-width: 560px; margin: 0 auto var(--space-6); }
+
+    /* Footer */
+    .footer { background: #1F2A38; color: #fff; padding: var(--space-12) 0 var(--space-6); }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: var(--space-8); margin-bottom: var(--space-8); }
+    .footer h3 { font-size: var(--text-body); font-weight: 700; margin-bottom: var(--space-3); }
+    .footer p, .footer a { color: rgba(255,255,255,0.8); font-size: var(--text-body-sm); }
+    .footer a { display: block; margin-bottom: var(--space-2); transition: color 0.2s; }
+    .footer a:hover { color: #fff; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.2); padding-top: var(--space-4); text-align: center; }
+    .footer-bottom p { color: rgba(255,255,255,0.7); font-size: var(--text-small); }
+
+    /* Modal */
+    .modal {
+      position: fixed; inset: 0; z-index: 1000;
+      background: var(--overlay); display: none; align-items: center; justify-content: center;
+      padding: var(--space-4); opacity: 0; transition: opacity 0.2s ease;
+    }
+    .modal.active { display: flex; opacity: 1; }
+    .modal-card {
+      background: var(--surface); border-radius: var(--radius-xl); width: 100%; max-width: 480px;
+      box-shadow: 0 20px 40px var(--shadow-strong); transform: translateY(20px); transition: transform 0.25s ease;
+      overflow: hidden;
+    }
+    .modal.active .modal-card { transform: translateY(0); }
+    .modal-header { padding: var(--space-4) var(--space-6); border-bottom: 1px solid var(--divider); display: flex; align-items: center; justify-content: space-between; }
+    .modal-header h3 { font-size: var(--text-title-sm); }
+    .modal-close { color: var(--text-muted); width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-full); }
+    .modal-close:hover { background: var(--fill-1); color: var(--text); }
+    .modal-body { padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4); }
+    .field { display: flex; flex-direction: column; gap: var(--space-2); }
+    .field label { font-size: var(--text-body-sm); font-weight: 600; }
+    .field input, .field select {
+      height: 44px; padding: 0 var(--space-3); border: 1px solid var(--border); border-radius: var(--radius-md);
+      font-size: var(--text-body); font-family: inherit; background: var(--surface);
+    }
+    .field input:focus, .field select:focus { outline: none; border-color: var(--focus); box-shadow: 0 0 0 3px var(--tint-selected); }
+    .modal-footer { padding: var(--space-4) var(--space-6); border-top: 1px solid var(--divider); display: flex; justify-content: flex-end; gap: var(--space-3); }
+
+    /* Mobile menu */
+    .mobile-nav {
+      position: fixed; top: 72px; left: 0; right: 0; z-index: 95; background: var(--surface);
+      padding: var(--space-4) var(--space-6); box-shadow: 0 12px 24px var(--shadow);
+      display: flex; flex-direction: column; gap: var(--space-2);
+      opacity: 0; transform: translateY(-8px); pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .mobile-nav.active { opacity: 1; transform: translateY(0); pointer-events: auto; }
+    .mobile-nav a { font-size: var(--text-title-sm); padding: var(--space-3) 0; border-bottom: 1px solid var(--divider); }
+    .mobile-nav-close { align-self: flex-end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-image img { height: 300px; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .doctors-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav { display: none; }
+      .menu-btn { display: inline-flex; }
+      .header-actions .btn-primary, .header-actions .btn-secondary { display: none; }
+      .services-grid { grid-template-columns: 1fr; }
+      .doctors-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 26px; }
+      .hero-image img { height: 220px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo"><img src="assets/images/logo.png" alt="Clínica Wiza" height="40"></a>
+      <nav class="nav">
+        <a href="#servicos">Serviços</a>
+        <a href="#medicos">Médicos</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-secondary" data-open-modal>Fale conosco</button>
+        <button class="btn btn-primary" data-open-modal>Agendar consulta</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#servicos">Serviços</a>
+    <a href="#medicos">Médicos</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#contato">Contato</a>
+    <button class="btn btn-primary" data-open-modal>Agendar consulta</button>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-content-anim">
+        <div class="hero-eyebrow">Clínica Wiza · Cuidado humano</div>
+        <h1>Cuidando da sua saúde com acolhimento e confiança</h1>
+        <p>Atendimento médico de qualidade, com profissionais qualificados e agendamento simples em poucos passos.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" data-open-modal>Agendar consulta</button>
+          <a class="btn btn-secondary" href="#contato">Fale conosco</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80" alt="Profissional de saúde atendendo paciente">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section-header wow fadeInUp">
+        <h2>Nossos serviços</h2>
+        <p>Uma gama de cuidados para atender você e a sua família.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card wow fadeInUp">
+          <img class="service-img" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Clínica geral">
+          <div class="service-body">
+            <h3>Clínica geral</h3>
+            <p>Atendimento médico geral para diagnóstico e tratamento.</p>
+            <div class="service-meta">
+              <span class="service-price">30.000 kz</span>
+              <button class="btn btn-primary" data-open-modal>Agendar</button>
+            </div>
+          </div>
+        </article>
+        <article class="service-card wow fadeInUp">
+          <img class="service-img" src="https://images.unsplash.com/photo-1579684453423-f84349ef60b0?auto=format&fit=crop&w=800&q=80" alt="Cardiologia">
+          <div class="service-body">
+            <h3>Cardiologia</h3>
+            <p>Cuidados do coração e sistema cardiovascular.</p>
+            <div class="service-meta">
+              <span class="service-price">70.000 kz</span>
+              <button class="btn btn-primary" data-open-modal>Agendar</button>
+            </div>
+          </div>
+        </article>
+        <article class="service-card wow fadeInUp">
+          <img class="service-img" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80" alt="Pediatria">
+          <div class="service-body">
+            <h3>Pediatria</h3>
+            <p>Cuidados especializados para crianças e adolescentes.</p>
+            <div class="service-meta">
+              <span class="service-price">12.000 kz</span>
+              <button class="btn btn-primary" data-open-modal>Agendar</button>
+            </div>
+          </div>
+        </article>
+        <article class="service-card wow fadeInUp">
+          <img class="service-img" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Ortopedia">
+          <div class="service-body">
+            <h3>Ortopedia</h3>
+            <p>Tratamento do sistema musculoesquelético.</p>
+            <div class="service-meta">
+              <span class="service-price">220.000 kz</span>
+              <button class="btn btn-primary" data-open-modal>Agendar</button>
+            </div>
+          </div>
+        </article>
+        <article class="service-card wow fadeInUp">
+          <img class="service-img" src="https://images.unsplash.com/photo-1579684453423-f84349ef60b0?auto=format&fit=crop&w=800&q=80" alt="Dermatologia">
+          <div class="service-body">
+            <h3>Dermatologia</h3>
+            <p>Cuidados com a pele, cabelos e unhas.</p>
+            <div class="service-meta">
+              <span class="service-price">200.000 kz</span>
+              <button class="btn btn-primary" data-open-modal>Agendar</button>
+            </div>
+          </div>
+        </article>
+        <article class="service-card wow fadeInUp">
+          <img class="service-img" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80" alt="Ginecologia">
+          <div class="service-body">
+            <h3>Ginecologia</h3>
+            <p>Saúde da mulher e sistema reprodutivo.</p>
+            <div class="service-meta">
+              <span class="service-price">190.000 kz</span>
+              <button class="btn btn-primary" data-open-modal>Agendar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section class="section section-alt" id="medicos">
+    <div class="container">
+      <div class="section-header wow fadeInUp">
+        <h2>Nossos médicos</h2>
+        <p>Equipe qualificada e dedicada ao seu bem-estar.</p>
+      </div>
+      <div class="doctors-grid">
+        <article class="doctor-card wow fadeInUp">
+          <img class="doctor-img" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Dr. João Manuel">
+          <div class="doctor-body">
+            <h3>Dr. João Manuel</h3>
+            <span class="badge">Cardiologista</span>
+            <p class="doctor-bio">Especialista em cardiologia com mais de 15 anos de experiência.</p>
+          </div>
+        </article>
+        <article class="doctor-card wow fadeInUp">
+          <img class="doctor-img" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80" alt="Dra. Maria Fernanda">
+          <div class="doctor-body">
+            <h3>Dra. Maria Fernanda</h3>
+            <span class="badge">Pediatra</span>
+            <p class="doctor-bio">Especialista em pediatria com foco em cuidados infantis.</p>
+          </div>
+        </article>
+        <article class="doctor-card wow fadeInUp">
+          <img class="doctor-img" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" alt="Dr. Pedro António">
+          <div class="doctor-body">
+            <h3>Dr. Pedro António</h3>
+            <span class="badge">Ortopedista</span>
+            <p class="doctor-bio">Especialista em ortopedia e cirurgia do trauma.</p>
+          </div>
+        </article>
+        <article class="doctor-card wow fadeInUp">
+          <img class="doctor-img" src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=800&q=80" alt="Dra. Ana Lúcia">
+          <div class="doctor-body">
+            <h3>Dra. Ana Lúcia</h3>
+            <span class="badge">Dermatologista</span>
+            <p class="doctor-bio">Especialista em dermatologia clínica e estética.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="depoimentos">
+    <div class="container">
+      <div class="section-header wow fadeInUp">
+        <h2>Depoimentos</h2>
+        <p>O que nossos pacientes dizem.</p>
+      </div>
+      <div class="testimonials-grid">
+        <article class="testimonial-card wow fadeInUp">
+          <p class="testimonial-quote">“Excelente atendimento! O Dr. Carlos foi muito atencioso e resolveu meu problema rapidamente.”</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Delini">
+            <div>
+              <div class="testimonial-name">Delini</div>
+              <div class="testimonial-role">Paciente</div>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card wow fadeInUp">
+          <p class="testimonial-quote">“A Dra. Ana é maravilhosa com as crianças. Meu filho adora as consultas.”</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Eanes">
+            <div>
+              <div class="testimonial-name">Eanes</div>
+              <div class="testimonial-role">Pai de paciente</div>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card wow fadeInUp">
+          <p class="testimonial-quote">“Estrutura moderna, profissionais qualificados e atendimento humanizado.”</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Baptista">
+            <div>
+              <div class="testimonial-name">Baptista</div>
+              <div class="testimonial-role">Paciente</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="agendar">
+    <div class="container">
+      <h2>Agende sua consulta</h2>
+      <p>Escolha o serviço e o horário que melhor se encaixam na sua rotina.</p>
+      <button class="btn btn-primary" data-open-modal>Agendar agora</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contato">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Clínica Wiza</h3>
+          <p>Cuidado médico com acolhimento, profissionalismo e simplicidade.</p>
+        </div>
+        <div>
+          <h3>Links</h3>
+          <a href="#servicos">Serviços</a>
+          <a href="#medicos">Médicos</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div>
+          <h3>Contato</h3>
+          <p>+244 900 000 000</p>
+          <p>contato@clinicawiza.com</p>
+          <p>Luanda, Angola</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Clínica Wiza. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Agendar consulta</h3>
+        <button class="modal-close" id="modalClose" aria-label="Fechar"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <div class="field">
+          <label for="nome">Nome completo</label>
+          <input id="nome" type="text" placeholder="Digite nome completo...">
+        </div>
+        <div class="field">
+          <label for="telefone">Telefone</label>
+          <input id="telefone" type="tel" placeholder="Digite telefone...">
+        </div>
+        <div class="field">
+          <label for="servico">Serviço</label>
+          <select id="servico">
+            <option>Clínica geral</option>
+            <option>Cardiologia</option>
+            <option>Pediatria</option>
+            <option>Ortopedia</option>
+            <option>Dermatologia</option>
+            <option>Ginecologia</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="data">Data</label>
+          <input id="data" type="date">
+        </div>
+        <div class="field">
+          <label for="hora">Horário</label>
+          <input id="hora" type="time">
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" id="modalCancel">Cancelar</button>
+        <button class="btn btn-primary" id="modalSubmit">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Lucide icons
+    document.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
+
+    // Sticky header shadow
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 8);
+    });
+
+    // Modal
+    const modal = document.getElementById('modal');
+    const openModal = () => { modal.classList.add('active'); document.body.style.overflow = 'hidden'; };
+    const closeModal = () => { modal.classList.remove('active'); document.body.style.overflow = ''; };
+    document.querySelectorAll('[data-open-modal]').forEach(el => el.addEventListener('click', openModal));
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+    document.getElementById('modalCancel').addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.getElementById('modalSubmit').addEventListener('click', () => {
+      alert('Consulta agendada! Entraremos em contato.');
+      closeModal();
+    });
+
+    // Mobile nav
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn.addEventListener('click', () => mobileNav.classList.toggle('active'));
+    mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileNav.classList.remove('active')));
+
+    // WOW.js init (after deferred scripts load)
+    window.addEventListener('load', () => { if (window.WOW) new WOW().init(); });
+  </script>
+</body>
+</html>
